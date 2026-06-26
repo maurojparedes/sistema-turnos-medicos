@@ -1,8 +1,11 @@
 # Sistema de Turnos Médicos
 
 **Materia:** Programación II
+
 **Alumno:** Mauro Paredes
+
 **Profesor:** Santiago Henn
+
 **Institución:** Instituto Superior Santo Domingo
 
 ---
